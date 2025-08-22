@@ -1,0 +1,22 @@
+
+positive:
+  - upgrade
+  - profit
+  - growth
+  - investment
+  - expansion
+  - record revenue
+negative:
+  - downgrade
+  - default
+  - bankruptcy
+  - debt restructuring
+  - fraud
+  - investigation
+  - recall
+  - layoffs
+  - weak demand
+neutral:
+  - guidance
+  - outlook
+  - announcement
